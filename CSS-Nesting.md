@@ -37,6 +37,9 @@ Met css nesting:
 Dus eigenlijk maak je met CSS nesting je code structuur zoals je zou doen in HTML, dit is voor vele ook veel makkelijker leesbaar. 
 Dit betekent dat je ook de code niet hoeft te herhalen, wanneer een een .child met een .parent wilt gaan stijlen.
 
+"thereby decreasing the amount of data downloaded by users." --> plus punten voor performance! 
+
+
 
 
 
