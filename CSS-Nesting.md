@@ -41,5 +41,13 @@ Dit betekent dat je ook de code niet hoeft te herhalen, wanneer een een .child m
 
 
 
+## Bronnen
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting
+* https://developer.mozilla.org/en-US/docs/Web/CSS/Nesting_selector
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting
+* https://blog.logrocket.com/native-css-nesting/#:~:text=Native%20CSS%20nesting%20is%20when,full%20support%20on%20many%20browsers.
+* https://developer.chrome.com/docs/css-ui/css-nesting
+* https://www.youtube.com/watch?v=dr6UAQUAiu4
+
 
 
