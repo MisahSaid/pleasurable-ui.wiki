@@ -1,0 +1,1 @@
+Als een van onze code afspraken hebben we besproken om css nesting te gaan gebruiken. Aangezien ik dat nog niet eerder heb gebruikt, vertel ik mijn process, denkwijze en hoe ik het toepas! 
